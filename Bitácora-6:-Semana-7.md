@@ -1,0 +1,12 @@
+V Mencionar las actividades realizadas respecto al curso y el desafío semanal
+V ¿Cómo enfrentaste el desafío?
+V ¿Fueron de utilidad los conceptos vistos en clases? ¿Por qué?
+V ¿Qué fue lo más complejo del desafío y cómo lo desarrollaste?
+V Si no alcanzaste a realizar todo ¿A qué se debió? ¿Qué acciones podrías realizar para enfrentar estas dificultades?
+V ¿Qué aprendizajes obtuviste al realizar el desafío?
+
+Durante la capacitación se realizaron las siguientes actividades: en primer lugar se presentó la noticia semanal. Posteriormente, en la capacitación se nos enseñó cuáles eran los tipos y niveles de autonomía que existen en los vehículos autónomos (estos conceptos sirvieron más que nada para darnos un trasfondo teórico del problema). Después, se nos presentó el desafío, que consistía en poder aplicar un freno de emergencia en caso de que esté al frente de un duckie.
+
+Para enfrentar el problema, primero tratamos de mejorar ciertos parámetros de nuestro código para detectar patos y creamos el tópico para entregar la distancia a este, lo cual tratamos de comprobar imprimiendo en la pantalla los resultados. Sin embargo, a la altura del suelo nos daba distancias muy grandes, debido a que detectaba solo un área pequeña del pato, por lo que tratamos de modificar los parámetros del código de manera de poder detectar colores más oscuros y evitar problemas de visión. No obstante, nos tomaba colores que no concordaban con los del pato, así que decidimos dejarlo en los parámetros normales. Luego, tratamos de crear los tópicos y nodos necesarios para poder recibir la información de la cámara y de los comandos del joystick para ver el movimiento del duckiebot.
+
+Lo más complejo al realizar el desafío fueron los problemas técnicos que tuvimos al tratar de visualizar la cámara y la confusión que tuvimos para relacionar los nodos y tópicos. Tratamos de reiniciar el terminal varias veces para poder solucionar el problema con la cámara y realizamos varias consultas y lluvias de ideas para poder conectar los nodos y tópicos adecuadamente. Lamentablemente, no pudimos completar el desafío por lo planteado anteriormente. Para sobrellevar esto, creo que lo mejor sería ponernos una lista de procedimiento y prioridades al inicio de la clase para así poder avanzar en lo primordial y después fijarnos en otros aspectos técnicos. Sin embargo puedo decir que al realizar el desafío aprendí cómo se pueden conectar múltiples nodos y tópicos al mismo tiempo para poder tomar decisiones en tiempo real.
